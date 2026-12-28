@@ -2,6 +2,8 @@
 
 Researcher at **Inria** (CRONOS team), Université Côte d'Azur, Nice, France.
 
+Previously in Chile, where my lab's code lives at [brincolab](https://github.com/brincolab).
+
 I use information theory, statistical physics and whole-brain models to understand how brain dynamics change when consciousness is lost, altered or recovered: anaesthesia, sleep, disorders of consciousness and psychedelics.
 
 ### What I work on
